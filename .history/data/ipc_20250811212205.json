@@ -1,0 +1,27 @@
+[
+    {
+        "section_number": "1",
+        "title": "Introduction",
+        "description": "This section introduces the Indian Penal Code."
+    },
+    {
+        "section_number": "2",
+        "title": "General Explanations",
+        "description": "This section provides general explanations of terms used in the IPC."
+    },
+    {
+        "section_number": "3",
+        "title": "Punishment",
+        "description": "This section defines the punishment for offenses."
+    },
+    {
+        "section_number": "4",
+        "title": "Culpable Homicide",
+        "description": "This section deals with culpable homicide."
+    },
+    {
+        "section_number": "5",
+        "title": "Attempt to Commit Offenses",
+        "description": "This section discusses attempts to commit offenses."
+    }
+]
